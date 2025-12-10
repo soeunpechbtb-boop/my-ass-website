@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Daily News Hub</title>
+    <link rel="stylesheet" href="styles1.css">
+    <style>
+        /* Internal CSS for Contact page */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin: 40px 0;
+        }
+        
+        .contact-info {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin: 25px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .info-item-icon {
+            font-size: 2em;
+            margin-right: 20px;
+            color: #667eea;
+        }
+        
+        .info-item-content h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .info-item-content p {
+            color: #666;
+            margin: 5px 0;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 50px;
+            font-size: 1.5em;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            transform: scale(1.1);
+        }
+        
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">📰 Daily News Hub</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="world.html">World</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="business.html">Business</a></li>
+                <li><a href="sports.html">Sports</a></li>
+                <li><a href="entertainment.html">Entertainment</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p class="text-center">We'd love to hear from you! Get in touch with our team.</p>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                
+                <div class="info-item">
+                    <div class="info-item-icon">📍</div>
+                    <div class="info-item-content">
+                        <h3>Visit Our Office</h3>
+                        <p>123 News Boulevard</p>
+                        <p>Media District, NY 10001</p>
+                        <p>United States</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-item-icon">📧</div>
+                    <div class="info-item-content">
+                        <h3>Email Us</h3>
+                        <p>General: info@dailynewshub.com</p>
+                        <p>Editorial: editorial@dailynewshub.com</p>
+                        <p>Support: support@dailynewshub.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-item-icon">📞</div>
+                    <div class="info-item-content">
+                        <h3>Call Us</h3>
+                        <p>Main: +1 (555) 123-4567</p>
+                        <p>Newsroom: +1 (555) 123-4568</p>
+                        <p>Monday - Friday: 9AM - 6PM EST</p>
+                    </div>
+                </div>
+
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="john.doe@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject...</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="editorial">Editorial Question</option>
+                            <option value="technical">Technical Support</option>
+                            <option value="advertising">Advertising</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" required placeholder="Tell us what's on your mind..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="article-container mt-20">
+            <h2>Frequently Asked Questions</h2>
+            
+            <h3>How can I submit a news tip?</h3>
+            <p>If you have a news tip or story idea, please email our editorial team at editorial@dailynewshub.com. We review all submissions carefully and follow up on credible leads.</p>
+            
+            <h3>Do you accept guest articles?</h3>
+            <p>We occasionally accept guest contributions from experts in various fields. Please send your pitch or completed article to editorial@dailynewshub.com for consideration.</p>
+            
+            <h3>How can I report an error?</h3>
+            <p>We take accuracy seriously. If you've spotted an error in our reporting, please email corrections@dailynewshub.com with details about the article and the correction needed.</p>
+            
+            <h3>Can I use your content?</h3>
+            <p>Our content is protected by copyright. For licensing inquiries or permission to republish, please contact licensing@dailynewshub.com.</p>
+            
+            <h3>How do I advertise with you?</h3>
+            <p>For advertising opportunities, please reach out to our advertising team at advertising@dailynewshub.com or call +1 (555) 123-4569.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Daily News Hub. All rights reserved.</p>
+            <p>Stay informed with the latest news from around the globe</p>
+        </div>
+    </footer>
+</body>
+</html>
